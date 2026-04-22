@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    }
+body {
+    color: #39a6b2;
+    font-family: Helvetica, Arial, sans-serif;
+    }
+/* apply styles to <header> */
+ header {
+    padding: 20px 35px;
+    background-color: #39a6b2;
+    }    
+header h1 {
+    font-weight: bold;
+    font-size: 36px;
+    color: #fce138;
+    margin: 0;
+    }
+
+header a {
+    color: #fce138;
+    }
+/* Link တွေအောက်က မျဉ်းတားတာကို ဖျောက်မယ် */
+header a {
+    text-decoration: none;
+    color: #fce138;
+    }
+
+/* Menu တစ်ခုလုံးကို ညာဘက်ကပ်မယ် */
+header nav {
+    float: right;
+    margin: 7px 0;
+    }
+
+/* List item တွေကို ဘေးတိုက်တန်းစီမယ် */
+header nav ul li {
+    display: inline;
+    }
+
+/* Link တစ်ခုချင်းစီကြား နေရာချန်မယ် */
+header nav ul li a {
+    margin: 0 30px;
+    font-weight: lighter;
+    font-size: 22px;
+    }        
